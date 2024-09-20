@@ -9,5 +9,5 @@ The Golden Vine block is a type of climbable vine that can grow vertically on wa
 Crafting shapeless:
 > ![?](../images/golden_vine.png)
 >  └━➡ 2 × ![?](../images/glowstone_pile.png)
-> ![?](../../images/golden_vine.png)
->  └━➡ 2 × ![?](../../images/glowstone_pile.png)
+> ![?](../images/golden_vine.png)
+>  └━➡ 2 × ![?](../images/glowstone_pile.png)

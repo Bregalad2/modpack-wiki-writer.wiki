@@ -10,5 +10,5 @@ Drops itself when broken.
 Crafting shapeless:
 > ![?](../images/gray_mold.png)
 >  └━➡ ![?](../images/gray_dye.png)
-> ![?](../../images/gray_mold.png)
->  └━➡ ![?](../../images/gray_dye.png)
+> ![?](../images/gray_mold.png)
+>  └━➡ ![?](../images/gray_dye.png)

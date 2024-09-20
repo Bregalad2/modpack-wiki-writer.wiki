@@ -10,5 +10,5 @@ Drops itself when broken.
 Crafting shapeless:
 > ![?](../images/nether_grass.png)
 >  └━➡ ![?](../images/wall_moss.png)
-> ![?](../../images/nether_grass.png)
->  └━➡ ![?](../../images/wall_moss.png)
+> ![?](../images/nether_grass.png)
+>  └━➡ ![?](../images/wall_moss.png)
